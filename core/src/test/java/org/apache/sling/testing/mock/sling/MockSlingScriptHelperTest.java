@@ -162,7 +162,6 @@ public class MockSlingScriptHelperTest {
     /**
      * Test method for {@link org.apache.sling.testing.mock.sling.MockSlingScriptHelper#dispose()}.
      */
-    @SuppressWarnings("deprecation")
     @Deprecated
     @Test
     public void testDispose() {
